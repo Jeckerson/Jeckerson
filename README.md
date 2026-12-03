@@ -13,13 +13,13 @@
 
 #### :pushpin: Latest releases I've contributed to
 
-- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 1 day ago) - Generate or migrate database changes via migrations.
-- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 3 days ago) - Phalcon Tutorial
-- [phalcon/vokuro](https://github.com/phalcon/vokuro) ([v5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5), 3 days ago) - Sample application for Phalcon Framework (Acl, Auth, Security)
-- [phalcon/volt](https://github.com/phalcon/volt) ([v1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1), 3 days ago) - Volt template engine.
-- [phalcon/phql](https://github.com/phalcon/phql) ([v1.0.1](https://github.com/phalcon/phql/releases/tag/v1.0.1), 3 days ago) - Phalcon Query Language (PHQL).
-- [phalcon/annotations](https://github.com/phalcon/annotations) ([v1.0.1](https://github.com/phalcon/annotations/releases/tag/v1.0.1), 3 days ago) - Annotations parser library
-- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) ([v3.0.2](https://github.com/phalcon/bridge-psr3/releases/tag/v3.0.2), 3 days ago) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions
-- [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) ([v2.0.1](https://github.com/phalcon/bridge-psr11/releases/tag/v2.0.1), 3 days ago) - Bridge PSR-11 connects the Phalcon Container and the PSR-11 standard in both directions
-- [phalcon/debugbar](https://github.com/phalcon/debugbar) ([v1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1), 3 days ago) - 
-- [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.1](https://github.com/phalcon/cphalcon/releases/tag/v5.24.1), 4 days ago) - High performance, full-stack PHP framework delivered as a C extension.
+- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 2 days ago) - Generate or migrate database changes via migrations.
+- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 4 days ago) - Phalcon Tutorial
+- [phalcon/vokuro](https://github.com/phalcon/vokuro) ([v5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5), 4 days ago) - Sample application for Phalcon Framework (Acl, Auth, Security)
+- [phalcon/volt](https://github.com/phalcon/volt) ([v1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1), 4 days ago) - Volt template engine.
+- [phalcon/phql](https://github.com/phalcon/phql) ([v1.0.1](https://github.com/phalcon/phql/releases/tag/v1.0.1), 4 days ago) - Phalcon Query Language (PHQL).
+- [phalcon/annotations](https://github.com/phalcon/annotations) ([v1.0.1](https://github.com/phalcon/annotations/releases/tag/v1.0.1), 4 days ago) - Annotations parser library
+- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) ([v3.0.2](https://github.com/phalcon/bridge-psr3/releases/tag/v3.0.2), 4 days ago) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions
+- [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) ([v2.0.1](https://github.com/phalcon/bridge-psr11/releases/tag/v2.0.1), 4 days ago) - Bridge PSR-11 connects the Phalcon Container and the PSR-11 standard in both directions
+- [phalcon/debugbar](https://github.com/phalcon/debugbar) ([v1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1), 4 days ago) - 
+- [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.1](https://github.com/phalcon/cphalcon/releases/tag/v5.24.1), 5 days ago) - High performance, full-stack PHP framework delivered as a C extension.
