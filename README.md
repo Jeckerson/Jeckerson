@@ -4,8 +4,8 @@
 - [zephir-lang/php-zephir-parser](https://github.com/zephir-lang/php-zephir-parser) - The Zephir Parser delivered as a C extension for the PHP language. (2 weeks ago)
 - [phalcon/cphalcon](https://github.com/phalcon/cphalcon) - High performance, full-stack PHP framework delivered as a C extension. (3 weeks ago)
 - [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (3 weeks ago)
-- [phalcon/volt](https://github.com/phalcon/volt) - Volt template engine. (3 weeks ago)
-- [phalcon/phql](https://github.com/phalcon/phql) - Phalcon Query Language (PHQL). (3 weeks ago)
+- [phalcon/volt](https://github.com/phalcon/volt) - Volt template engine. (4 weeks ago)
+- [phalcon/phql](https://github.com/phalcon/phql) - Phalcon Query Language (PHQL). (4 weeks ago)
 - [phalcon/phalcon](https://github.com/phalcon/phalcon) - Phalcon Framework as a PHP implementation (4 weeks ago)
 - [zephir-lang/documentation](https://github.com/zephir-lang/documentation) - Zephir Documentation (1 month ago)
 - [zephir-lang/setup-php-sdk](https://github.com/zephir-lang/setup-php-sdk) - GitHub Action to setup PHP SDK and Developer Pack for Windows PHP builds (1 month ago)
@@ -13,13 +13,13 @@
 
 #### :pushpin: Latest releases I've contributed to
 
-- [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.2](https://github.com/phalcon/cphalcon/releases/tag/v5.24.2), 1 day ago) - High performance, full-stack PHP framework delivered as a C extension.
-- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 4 days ago) - Generate or migrate database changes via migrations.
-- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 6 days ago) - Phalcon Tutorial
-- [phalcon/vokuro](https://github.com/phalcon/vokuro) ([v5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5), 6 days ago) - Sample application for Phalcon Framework (Acl, Auth, Security)
-- [phalcon/volt](https://github.com/phalcon/volt) ([v1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1), 6 days ago) - Volt template engine.
-- [phalcon/phql](https://github.com/phalcon/phql) ([v1.0.1](https://github.com/phalcon/phql/releases/tag/v1.0.1), 6 days ago) - Phalcon Query Language (PHQL).
-- [phalcon/annotations](https://github.com/phalcon/annotations) ([v1.0.1](https://github.com/phalcon/annotations/releases/tag/v1.0.1), 6 days ago) - Annotations parser library
-- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) ([v3.0.2](https://github.com/phalcon/bridge-psr3/releases/tag/v3.0.2), 6 days ago) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions
-- [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) ([v2.0.1](https://github.com/phalcon/bridge-psr11/releases/tag/v2.0.1), 6 days ago) - Bridge PSR-11 connects the Phalcon Container and the PSR-11 standard in both directions
-- [phalcon/debugbar](https://github.com/phalcon/debugbar) ([v1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1), 6 days ago) - 
+- [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.2](https://github.com/phalcon/cphalcon/releases/tag/v5.24.2), 2 days ago) - High performance, full-stack PHP framework delivered as a C extension.
+- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 5 days ago) - Generate or migrate database changes via migrations.
+- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 1 week ago) - Phalcon Tutorial
+- [phalcon/vokuro](https://github.com/phalcon/vokuro) ([v5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5), 1 week ago) - Sample application for Phalcon Framework (Acl, Auth, Security)
+- [phalcon/volt](https://github.com/phalcon/volt) ([v1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1), 1 week ago) - Volt template engine.
+- [phalcon/phql](https://github.com/phalcon/phql) ([v1.0.1](https://github.com/phalcon/phql/releases/tag/v1.0.1), 1 week ago) - Phalcon Query Language (PHQL).
+- [phalcon/annotations](https://github.com/phalcon/annotations) ([v1.0.1](https://github.com/phalcon/annotations/releases/tag/v1.0.1), 1 week ago) - Annotations parser library
+- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) ([v3.0.2](https://github.com/phalcon/bridge-psr3/releases/tag/v3.0.2), 1 week ago) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions
+- [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) ([v2.0.1](https://github.com/phalcon/bridge-psr11/releases/tag/v2.0.1), 1 week ago) - Bridge PSR-11 connects the Phalcon Container and the PSR-11 standard in both directions
+- [phalcon/debugbar](https://github.com/phalcon/debugbar) ([v1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1), 1 week ago) - 
