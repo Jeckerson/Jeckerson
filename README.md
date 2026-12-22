@@ -1,9 +1,9 @@
 #### :wrench: Work in progress
 
 - [pilothouse/bosun](https://github.com/pilothouse/bosun) - Native macOS workbench for GitHub and coding agents. Connection rail for SSH remotes and local folders, an issue/PR detail pane, an org/repo tree and a built-in libghostty terminal drawn with Metal. (1 day ago)
-- [zephir-lang/zephir](https://github.com/zephir-lang/zephir) - Zephir is a compiled high-level language aimed to ease the creation of C-extensions for PHP (1 day ago)
-- [pilothouse/homebrew-bosun](https://github.com/pilothouse/homebrew-bosun) -  (2 days ago)
-- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) - Go packages for Portuguese business paperwork. (3 days ago)
+- [zephir-lang/zephir](https://github.com/zephir-lang/zephir) - Zephir is a compiled high-level language aimed to ease the creation of C-extensions for PHP (2 days ago)
+- [pilothouse/homebrew-bosun](https://github.com/pilothouse/homebrew-bosun) -  (3 days ago)
+- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) - Go packages for Portuguese business paperwork. (4 days ago)
 - [zephir-lang/php-zephir-parser](https://github.com/zephir-lang/php-zephir-parser) - The Zephir Parser delivered as a C extension for the PHP language. (1 month ago)
 - [phalcon/cphalcon](https://github.com/phalcon/cphalcon) - High performance, full-stack PHP framework delivered as a C extension. (1 month ago)
 - [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (1 month ago)
@@ -13,10 +13,10 @@
 
 #### :pushpin: Latest releases I've contributed to
 
-- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) ([v0.3.0](https://github.com/Jeckerson/ptfinance/releases/tag/v0.3.0), 3 days ago) - Go packages for Portuguese business paperwork.
+- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) ([v0.3.0](https://github.com/Jeckerson/ptfinance/releases/tag/v0.3.0), 4 days ago) - Go packages for Portuguese business paperwork.
 - [phalcon/cli-options-parser](https://github.com/phalcon/cli-options-parser) ([v3.0.0](https://github.com/phalcon/cli-options-parser/releases/tag/v3.0.0), 2 weeks ago) - Command line arguments/options parser to use in Phalcon applications.
 - [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.2](https://github.com/phalcon/cphalcon/releases/tag/v5.24.2), 2 weeks ago) - High performance, full-stack PHP framework delivered as a C extension.
-- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 2 weeks ago) - Generate or migrate database changes via migrations.
+- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 3 weeks ago) - Generate or migrate database changes via migrations.
 - [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 3 weeks ago) - Phalcon Tutorial
 - [phalcon/vokuro](https://github.com/phalcon/vokuro) ([v5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5), 3 weeks ago) - Sample application for Phalcon Framework (Acl, Auth, Security)
 - [phalcon/volt](https://github.com/phalcon/volt) ([v1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1), 3 weeks ago) - Volt template engine.
