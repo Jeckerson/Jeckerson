@@ -1,7 +1,7 @@
 #### :wrench: Work in progress
 
-- [Jeckerson/redact](https://github.com/Jeckerson/redact) -  (today)
-- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) - Go packages for Portuguese business paperwork. (1 day ago)
+- [Jeckerson/redact](https://github.com/Jeckerson/redact) -  (1 day ago)
+- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) - Go packages for Portuguese business paperwork. (2 days ago)
 - [zephir-lang/zephir](https://github.com/zephir-lang/zephir) - Zephir is a compiled high-level language aimed to ease the creation of C-extensions for PHP (1 week ago)
 - [pilothouse/bosun](https://github.com/pilothouse/bosun) - Native macOS workbench for GitHub and coding agents. Connection rail for SSH remotes and local folders, an issue/PR detail pane, an org/repo tree and a built-in libghostty terminal drawn with Metal. (1 week ago)
 - [zephir-lang/php-zephir-parser](https://github.com/zephir-lang/php-zephir-parser) - The Zephir Parser delivered as a C extension for the PHP language. (1 week ago)
@@ -13,8 +13,8 @@
 
 #### :pushpin: Latest releases I've contributed to
 
-- [Jeckerson/redact](https://github.com/Jeckerson/redact) ([v1.0.1](https://github.com/Jeckerson/redact/releases/tag/v1.0.1), today) - 
-- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) ([v0.4.0](https://github.com/Jeckerson/ptfinance/releases/tag/v0.4.0), 1 day ago) - Go packages for Portuguese business paperwork.
+- [Jeckerson/redact](https://github.com/Jeckerson/redact) ([v1.0.1](https://github.com/Jeckerson/redact/releases/tag/v1.0.1), 1 day ago) - 
+- [Jeckerson/ptfinance](https://github.com/Jeckerson/ptfinance) ([v0.4.0](https://github.com/Jeckerson/ptfinance/releases/tag/v0.4.0), 2 days ago) - Go packages for Portuguese business paperwork.
 - [zephir-lang/zephir](https://github.com/zephir-lang/zephir) ([2.0.0](https://github.com/zephir-lang/zephir/releases/tag/2.0.0), 1 week ago) - Zephir is a compiled high-level language aimed to ease the creation of C-extensions for PHP
 - [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.25.0](https://github.com/phalcon/cphalcon/releases/tag/v5.25.0), 1 week ago) - High performance, full-stack PHP framework delivered as a C extension.
 - [phalcon/phalcon](https://github.com/phalcon/phalcon) ([v6.1.0](https://github.com/phalcon/phalcon/releases/tag/v6.1.0), 1 week ago) - Phalcon Framework as a PHP implementation
